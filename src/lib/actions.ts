@@ -36,20 +36,9 @@ export async function fetchVideoDetails(formData: FormData): Promise<{ message: 
     // Simulate API call and data fetching
     await new Promise(resolve => setTimeout(resolve, 1500));
 
-    // Mocked data
-    const videoDetails: VideoDetails = {
-      platform: platform || 'Unknown',
-      thumbnailUrl: 'https://placehold.co/1280x720.png',
-      title: 'Exploring the Wonders of the Cosmos: A Journey Through Space',
-      duration: '12:34',
-      resolutions: [
-        { label: '1080p', size: '125.8 MB' },
-        { label: '720p', size: '78.2 MB' },
-        { label: '480p', size: '45.5 MB' },
-        { label: '360p', size: '22.1 MB' },
-      ],
-      audioSize: '11.5 MB'
-    };
+    // TODO: Implement actual video details fetching logic here.
+    // Replace the mocked data below with the real data fetched from an external service.
+    const videoDetails: VideoDetails | null = null; // Replace with fetched data
 
     return { message: null, videoDetails };
   } catch (error) {
